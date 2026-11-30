@@ -19,3 +19,5 @@ This project creates an AI sales summary and automatically sends the report to e
 
 ### 3. Detailed Summary
 ![Email Report 3](Email-picture-3.png)
+### 4. Detailed Summary
+![Email Report 4](Email-picture-4.png)
