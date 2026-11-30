@@ -1,0 +1,7 @@
+import pandas as pd
+df= pd.read_csv("sales.csv")
+high_sales=df[df["Amount"]>1000]
+city_summary = high_sales.groupby("City")["Amount"].sum().reset_index()
+
+city_summary.to_csv("high_sales_by_city.csv",index=False)
+print("Filtered report ready!")
