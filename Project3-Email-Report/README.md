@@ -12,10 +12,10 @@ This project creates an AI sales summary and automatically sends the report to e
 ## Screenshots of the Email Report
 
 ### 1. Email Received
-![Email Report 1](email-report-1.png)
+![Email Report 1](Email-report-1.png)
 
 ### 2. Full Report View
-![Email Report 2](email-report-2.png)
+![Email Report 2](Email-report-2.png)
 
 ### 3. Detailed Summary
-![Email Report 3](email-report-3.png)
+![Email Report 3](Email-report-3.png)
